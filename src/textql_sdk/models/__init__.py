@@ -1359,6 +1359,12 @@ if TYPE_CHECKING:
         OntologyManagementServiceExchangeOntologyGithubCodeResponse,
         OntologyManagementServiceExchangeOntologyGithubCodeResponseTypedDict,
     )
+    from .ontologymanagementservice_filepatchop import (
+        OntologyManagementServiceFilePatchRequest,
+        OntologyManagementServiceFilePatchRequestTypedDict,
+        OntologyManagementServiceFilePatchResponse,
+        OntologyManagementServiceFilePatchResponseTypedDict,
+    )
     from .ontologymanagementservice_finalizeontologyfileuploadop import (
         OntologyManagementServiceFinalizeOntologyFileUploadRequest,
         OntologyManagementServiceFinalizeOntologyFileUploadRequestTypedDict,
@@ -6346,6 +6352,14 @@ if TYPE_CHECKING:
         TextqlRPCPublicPatchesFileChatUsage,
         TextqlRPCPublicPatchesFileChatUsageTypedDict,
     )
+    from .textql_rpc_public_patches_filepatchrequest import (
+        TextqlRPCPublicPatchesFilePatchRequest,
+        TextqlRPCPublicPatchesFilePatchRequestTypedDict,
+    )
+    from .textql_rpc_public_patches_filepatchresponse import (
+        TextqlRPCPublicPatchesFilePatchResponse,
+        TextqlRPCPublicPatchesFilePatchResponseTypedDict,
+    )
     from .textql_rpc_public_patches_fileusage import (
         TextqlRPCPublicPatchesFileUsage,
         TextqlRPCPublicPatchesFileUsageTypedDict,
@@ -9900,6 +9914,10 @@ __all__ = [
     "OntologyManagementServiceExchangeOntologyGithubCodeRequestTypedDict",
     "OntologyManagementServiceExchangeOntologyGithubCodeResponse",
     "OntologyManagementServiceExchangeOntologyGithubCodeResponseTypedDict",
+    "OntologyManagementServiceFilePatchRequest",
+    "OntologyManagementServiceFilePatchRequestTypedDict",
+    "OntologyManagementServiceFilePatchResponse",
+    "OntologyManagementServiceFilePatchResponseTypedDict",
     "OntologyManagementServiceFinalizeOntologyFileUploadRequest",
     "OntologyManagementServiceFinalizeOntologyFileUploadRequestTypedDict",
     "OntologyManagementServiceFinalizeOntologyFileUploadResponse",
@@ -12680,6 +12698,10 @@ __all__ = [
     "TextqlRPCPublicPatchesExchangeOntologyGithubCodeResponseTypedDict",
     "TextqlRPCPublicPatchesFileChatUsage",
     "TextqlRPCPublicPatchesFileChatUsageTypedDict",
+    "TextqlRPCPublicPatchesFilePatchRequest",
+    "TextqlRPCPublicPatchesFilePatchRequestTypedDict",
+    "TextqlRPCPublicPatchesFilePatchResponse",
+    "TextqlRPCPublicPatchesFilePatchResponseTypedDict",
     "TextqlRPCPublicPatchesFileUsage",
     "TextqlRPCPublicPatchesFileUsageTypedDict",
     "TextqlRPCPublicPatchesFinalizeOntologyFileUploadRequest",
@@ -14777,6 +14799,10 @@ _dynamic_imports: dict[str, str] = {
     "OntologyManagementServiceExchangeOntologyGithubCodeRequestTypedDict": ".ontologymanagementservice_exchangeontologygithubcodeop",
     "OntologyManagementServiceExchangeOntologyGithubCodeResponse": ".ontologymanagementservice_exchangeontologygithubcodeop",
     "OntologyManagementServiceExchangeOntologyGithubCodeResponseTypedDict": ".ontologymanagementservice_exchangeontologygithubcodeop",
+    "OntologyManagementServiceFilePatchRequest": ".ontologymanagementservice_filepatchop",
+    "OntologyManagementServiceFilePatchRequestTypedDict": ".ontologymanagementservice_filepatchop",
+    "OntologyManagementServiceFilePatchResponse": ".ontologymanagementservice_filepatchop",
+    "OntologyManagementServiceFilePatchResponseTypedDict": ".ontologymanagementservice_filepatchop",
     "OntologyManagementServiceFinalizeOntologyFileUploadRequest": ".ontologymanagementservice_finalizeontologyfileuploadop",
     "OntologyManagementServiceFinalizeOntologyFileUploadRequestTypedDict": ".ontologymanagementservice_finalizeontologyfileuploadop",
     "OntologyManagementServiceFinalizeOntologyFileUploadResponse": ".ontologymanagementservice_finalizeontologyfileuploadop",
@@ -17784,6 +17810,10 @@ _dynamic_imports: dict[str, str] = {
     "TextqlRPCPublicPatchesExchangeOntologyGithubCodeResponseTypedDict": ".textql_rpc_public_patches_exchangeontologygithubcoderesponse",
     "TextqlRPCPublicPatchesFileChatUsage": ".textql_rpc_public_patches_filechatusage",
     "TextqlRPCPublicPatchesFileChatUsageTypedDict": ".textql_rpc_public_patches_filechatusage",
+    "TextqlRPCPublicPatchesFilePatchRequest": ".textql_rpc_public_patches_filepatchrequest",
+    "TextqlRPCPublicPatchesFilePatchRequestTypedDict": ".textql_rpc_public_patches_filepatchrequest",
+    "TextqlRPCPublicPatchesFilePatchResponse": ".textql_rpc_public_patches_filepatchresponse",
+    "TextqlRPCPublicPatchesFilePatchResponseTypedDict": ".textql_rpc_public_patches_filepatchresponse",
     "TextqlRPCPublicPatchesFileUsage": ".textql_rpc_public_patches_fileusage",
     "TextqlRPCPublicPatchesFileUsageTypedDict": ".textql_rpc_public_patches_fileusage",
     "TextqlRPCPublicPatchesFinalizeOntologyFileUploadRequest": ".textql_rpc_public_patches_finalizeontologyfileuploadrequest",
