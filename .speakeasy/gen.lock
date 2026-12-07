@@ -1,19 +1,19 @@
 lockVersion: 2.0.0
 id: 140336b3-3873-4a19-9c47-b02749d85f10
 management:
-  docChecksum: 198bbc45a8bd8de326cb4d5ea1fa264f
+  docChecksum: 5dc648a5850976b0f2f04fc3fbd82984
   docVersion: 1.0.0
-  speakeasyVersion: 1.812.1
-  generationVersion: 2.968.17
-  releaseVersion: 1.1.49
-  configChecksum: da1e869141faf41df52329e229f8020f
+  speakeasyVersion: 1.813.4
+  generationVersion: 2.969.7
+  releaseVersion: 1.1.50
+  configChecksum: 572b9990d491a86d0d322f8da8952640
   repoURL: https://github.com/TextQLLabs/textql-python-v3.git
   installationURL: https://github.com/TextQLLabs/textql-python-v3.git
   published: true
 persistentEdits:
-  generation_id: fe3b79ab-eab7-46eb-a507-72cfc9d7d755
-  pristine_commit_hash: d1adc35a328db26a5df2804eaef447ccdae378d9
-  pristine_tree_hash: e6c15f08f2e3c09cd2c31de0ae02141ebe18768b
+  generation_id: 7689fe2c-5041-425b-87e8-1240d7ee2686
+  pristine_commit_hash: 73d47e487f8a9d76d665836860fcb86a8796b5a9
+  pristine_tree_hash: 26330d8727a52ac8c0459331d0c807f3c70a86d3
 features:
   python:
     additionalDependencies: 1.1.0
@@ -2421,6 +2421,14 @@ trackedFiles:
     id: 291abb7c65dc
     last_write_checksum: sha1:ec3465a095d906a14c590f94608526315fecd8af
     pristine_git_object: d973db494780c4631600a9e0b3beb8074852e1d0
+  docs/models/ontologymanagementservicefilepatchrequest.md:
+    id: e070a547db78
+    last_write_checksum: sha1:5283472c8bf4643145e4b07c759705bd507a26e4
+    pristine_git_object: 9d4bee56e5775a1914ce72669ba7de1d26532846
+  docs/models/ontologymanagementservicefilepatchresponse.md:
+    id: 23e6ebf1e5ee
+    last_write_checksum: sha1:42852747d64368a33fa7a38058e3aa163a5dd53f
+    pristine_git_object: b78a80e99198016d6614b77eb7a41e3d8a953f1e
   docs/models/ontologymanagementservicefinalizeontologyfileuploadrequest.md:
     id: 7925bf53b259
     last_write_checksum: sha1:6b203bf5cd22d1adea59c1da0d6597767e02653d
@@ -5087,8 +5095,8 @@ trackedFiles:
     pristine_git_object: 352f0711c2b2f6962f8bf477ba35fd9d6551c418
   docs/models/textqlrpcpublicauditloglistauditlogsrequest.md:
     id: b5954e29a5f6
-    last_write_checksum: sha1:440ef709a35149c7354e2d886a77a47e99e90a1a
-    pristine_git_object: dcaf263b549983ff15ef6e7ae119d1c81ade8f8b
+    last_write_checksum: sha1:2f213b943ccad60a541c13f7b8cd11d54635b963
+    pristine_git_object: 98cf689b0575c3bf3e9173fadb82e19d405413c8
   docs/models/textqlrpcpublicauditloglistauditlogsresponse.md:
     id: 02d20dfb7bf7
     last_write_checksum: sha1:a1b8710f42088c39cd2a838c1a8f2e822d68ea94
@@ -8085,6 +8093,14 @@ trackedFiles:
     id: a829a2d86db7
     last_write_checksum: sha1:c14a1436764aec37525f34a5592d0172fb3ef998
     pristine_git_object: fc6db52f4929199f85ac998a83b282d2264bccde
+  docs/models/textqlrpcpublicpatchesfilepatchrequest.md:
+    id: ef75428320c7
+    last_write_checksum: sha1:021dd2f86aef17c9bdf86e5548ca560d3a505846
+    pristine_git_object: 662de338067c8125d5cc94d3b922ed0a7b9afc72
+  docs/models/textqlrpcpublicpatchesfilepatchresponse.md:
+    id: 81b0c1bc04e7
+    last_write_checksum: sha1:bf8f1923109aa9a9352427232e47c40d71b12fdc
+    pristine_git_object: c31f7b4516f5dda59f42126e9188b795bf93aeef
   docs/models/textqlrpcpublicpatchesfileusage.md:
     id: 974f2d5f50e6
     last_write_checksum: sha1:a7caeb6803ece233a6a3b74513968a08daacd14d
@@ -9995,8 +10011,8 @@ trackedFiles:
     pristine_git_object: d8d80448d83bc173a85e65865c8a65c4a3705240
   docs/models/textqlrpcpublicsandboxexectoolavailability.md:
     id: 8d4579355152
-    last_write_checksum: sha1:67cf3e0d2d5f4e5883ed99fb3bf444a3a4be6533
-    pristine_git_object: c9393222cea747f13667bcb9a7e31237bb7352e8
+    last_write_checksum: sha1:f628ddaf146d848dc823f85a4a14f6a11ef624dd
+    pristine_git_object: 650dcd4cc01fc98b60c19f655f7e610d611263cd
   docs/models/textqlrpcpublicsandboxqueryappdbtemplate.md:
     id: 62ccbfe8ddf1
     last_write_checksum: sha1:f535bf0179ffa12f013ba482e380b4a59f80dcef
@@ -10291,8 +10307,8 @@ trackedFiles:
     pristine_git_object: 2804611be03ae86bc52e908068b9f9972c8c9055
   docs/models/textqlrpcpublicslackinstallation.md:
     id: 763371bf8e65
-    last_write_checksum: sha1:b8ce1fe09ef319955e25071d34dfdf8f8c051683
-    pristine_git_object: 9f98048583bd8aeb6c01e3fafae29ac3b7f12ed8
+    last_write_checksum: sha1:27896337e0e77d97d1253a2bce3e0ee35cb33aed
+    pristine_git_object: 04dd1b40aa05bb5afe24047c9fd999509590a497
   docs/models/textqlrpcpublicslacklistchannelsresponse.md:
     id: cbfd50eb1975
     last_write_checksum: sha1:3e23a9510acfdc251def09b8adcd866926397edc
@@ -10607,8 +10623,8 @@ trackedFiles:
     pristine_git_object: 3504ead826f93b3583389db4b2e7e184704e0a95
   docs/sdks/auditlogs/README.md:
     id: 4ed8509e422e
-    last_write_checksum: sha1:ec9c2e858b68e5cc7d0da529b2c2d625e82976d5
-    pristine_git_object: f589b9a5e6564e37b3d532b0db6f91cf1094b185
+    last_write_checksum: sha1:fca8794b42187e22f6ea277c2d929a5d9dd64bac
+    pristine_git_object: 6b7c23555ec4e81a321e9f00d72e0d7fbe6db9a7
   docs/sdks/chats/README.md:
     id: ea139ac0a476
     last_write_checksum: sha1:7171153fdb00deb5b4546e9d59aa97e523f9ffcb
@@ -10643,8 +10659,8 @@ trackedFiles:
     pristine_git_object: d7092c77a65c65545425c22dee15d61f730d8e1e
   docs/sdks/ontologysdk/README.md:
     id: 569a26920a1e
-    last_write_checksum: sha1:b5452d739048f706e86279301b5a6621fce07866
-    pristine_git_object: c5ca0902bf5ab73d000b32ff39ec0f13736b3c7b
+    last_write_checksum: sha1:20a5a5f1031dc1acac933d44f1179288685d9c9a
+    pristine_git_object: 5176300e914093564474fbd9f2b318233e68bcbe
   docs/sdks/playbooks/README.md:
     id: e8797c3b29dd
     last_write_checksum: sha1:1c92e01218cedeb2b4f7036787175ca38245c9f9
@@ -10703,8 +10719,8 @@ trackedFiles:
     pristine_git_object: d45dd3dfed8f57c8dde47774f645a4eb9575ba90
   pyproject.toml:
     id: 5d07e7d72637
-    last_write_checksum: sha1:c882cd2caca82d6d7055396f17b0df688d9b6649
-    pristine_git_object: bc4724b0b94256c2e3f9cc30486424ed8482439e
+    last_write_checksum: sha1:632489b21e3df74b1dc46e8cc9bc6ab4aa1bae8d
+    pristine_git_object: f4957fd643d7cff3beea774004a6ebb8406559a7
   scripts/prepare_readme.py:
     id: e0c5957a6035
     last_write_checksum: sha1:d5a0f1ce09f7b890340fdb6f26345fce7dc9a70d
@@ -10731,8 +10747,8 @@ trackedFiles:
     pristine_git_object: a9e63d694ae036ae9a43efc262dd124a2e1062e7
   src/textql_sdk/_version.py:
     id: "226928447e58"
-    last_write_checksum: sha1:94f996d3fcaaa4df6c5b9b6bf00a51d00ab2195c
-    pristine_git_object: b844ba7fbe6e93cd74868ccfe231d8e5c077aa67
+    last_write_checksum: sha1:9f7bdc01ae6bc67bcca7e7799324bc15fa19ff5a
+    pristine_git_object: fa1d7e06a612282837615082ebc87584814d37c1
   src/textql_sdk/agents.py:
     id: 4ff492529583
     last_write_checksum: sha1:1060e715fa620b53bea0513649eda965460e904d
@@ -10747,8 +10763,8 @@ trackedFiles:
     pristine_git_object: b4dbf75d630d56f32817d37990a95f76b9797184
   src/textql_sdk/auditlogs.py:
     id: 3ce1ab522e54
-    last_write_checksum: sha1:8f4a86aa1b49d77a07f5fcf4b8c3b5623583f681
-    pristine_git_object: 9ce2518b5583f418d46f29281c3937893f94f0d7
+    last_write_checksum: sha1:4ba6e2dad1cb16346ec96963c6cd9bc0d362aad5
+    pristine_git_object: 3ea5123533e044de8058a6cd9b5a6d63fcb42be2
   src/textql_sdk/basesdk.py:
     id: 1f9a7060ec22
     last_write_checksum: sha1:3bcc9d85f236ac107c6391a01947681a1f8834b4
@@ -10807,8 +10823,8 @@ trackedFiles:
     pristine_git_object: f5227a747725a68f1c9b6ebffe42ac0d2436f77f
   src/textql_sdk/models/__init__.py:
     id: c8cef98ef3e7
-    last_write_checksum: sha1:c337be8f8ae2cb51d11f726fc2388ce15999cf91
-    pristine_git_object: fb0cac9c42101dad67e4fbbb61e7e62d155c3358
+    last_write_checksum: sha1:10d0241e1739067b29fad5600f124f2ad6950099
+    pristine_git_object: a30ee751e181da1c50e8e4faada9661e3d67c6f9
   src/textql_sdk/models/agentservice_createagentop.py:
     id: c31d4c4b52ae
     last_write_checksum: sha1:24b2c45a4cabd15ca9b7386929cb580260970e5e
@@ -11709,6 +11725,10 @@ trackedFiles:
     id: e8c588f58f3a
     last_write_checksum: sha1:84ce6f1857c9f224245bc3c26a6859f487474c8a
     pristine_git_object: be275366bc3eda5276c84d7db278855ca08b7cf9
+  src/textql_sdk/models/ontologymanagementservice_filepatchop.py:
+    id: 3a6d9dee2bb7
+    last_write_checksum: sha1:1652e93d08be816eb42877570f4ee69d35d189c1
+    pristine_git_object: d942065012f21917540a2bf7a84b66029ebd39a1
   src/textql_sdk/models/ontologymanagementservice_finalizeontologyfileuploadop.py:
     id: 62195ff7f52b
     last_write_checksum: sha1:3ea72ecd4b0bb855f0ca0d9a0ff286d8188e29b9
@@ -13159,8 +13179,8 @@ trackedFiles:
     pristine_git_object: c5af6265a0ffc556a291a0c66e4760c2eb65094d
   src/textql_sdk/models/textql_rpc_public_audit_log_listauditlogsrequest.py:
     id: 4fed89b7d4de
-    last_write_checksum: sha1:75d2bb661b05798079d08609abeb3b1c0b2f234b
-    pristine_git_object: 2f9655b48a277936a95a6fd390f2245a844eb9da
+    last_write_checksum: sha1:3e83f026c97c2e03277d42be6225d69f5d653018
+    pristine_git_object: 0c02121286533a33a0781ce6343f86339a8e49c3
   src/textql_sdk/models/textql_rpc_public_audit_log_listauditlogsresponse.py:
     id: 66c44678bb52
     last_write_checksum: sha1:fde6852519fcd1d7d1a5b6d7dda495ee91646c1e
@@ -15737,6 +15757,14 @@ trackedFiles:
     id: 665de7d16025
     last_write_checksum: sha1:0e26e27c83a344624652eba498adcba10347cf62
     pristine_git_object: d8d03b4ce3c7c1c6a4b8d70ddcbae8cb341079b2
+  src/textql_sdk/models/textql_rpc_public_patches_filepatchrequest.py:
+    id: 9028ab509b84
+    last_write_checksum: sha1:449587a70adb8521c8f41f3eb0e1c567ce34d65f
+    pristine_git_object: 3873c68c1d195c356d2831223205aff5120e8098
+  src/textql_sdk/models/textql_rpc_public_patches_filepatchresponse.py:
+    id: 3867b5e58317
+    last_write_checksum: sha1:c7fb97b0eaac31297561d030b30d9095d582a1bd
+    pristine_git_object: 0c69282b26d7fb8dc7dbac4b865764650a38ae7c
   src/textql_sdk/models/textql_rpc_public_patches_fileusage.py:
     id: 7bfbb39f6c66
     last_write_checksum: sha1:64ab3bf6b5a0e85973b007e9ef9d38dc5bee515d
@@ -17567,8 +17595,8 @@ trackedFiles:
     pristine_git_object: fe2657875f4608fc04df2a32c942b820ce182d54
   src/textql_sdk/models/textql_rpc_public_sandbox_exec_toolavailability.py:
     id: 3c8c59a12732
-    last_write_checksum: sha1:0d30dc04697bbb577ccadeb74f7c49f7c9afd9e6
-    pristine_git_object: a21005592f77770e7fc353595a39a2c6255ffda8
+    last_write_checksum: sha1:0bc652f4340213b4cf350cc08a9b423c03f279ea
+    pristine_git_object: 5f9be7ff6e0d543615c9206984e8e83ffc547e1b
   src/textql_sdk/models/textql_rpc_public_sandbox_query_appdbtemplate.py:
     id: 4a4b3bc8d82a
     last_write_checksum: sha1:401b2564377c2c3da2e625f300cc575e16c72813
@@ -17835,8 +17863,8 @@ trackedFiles:
     pristine_git_object: cccffa471c047977f638e1388af927c69b449a82
   src/textql_sdk/models/textql_rpc_public_slack_installation.py:
     id: 48f6f39f47dc
-    last_write_checksum: sha1:04fe2787bbccd76319100183bffc67b824d2f664
-    pristine_git_object: 878b000b7802a60d44884381f43dbedee07df659
+    last_write_checksum: sha1:bddd5ee996a6b3889d39b807281cc09301cb710e
+    pristine_git_object: 33bada64d0c0b24a7cf7494eaa5c6c1a732462d7
   src/textql_sdk/models/textql_rpc_public_slack_listchannelsresponse.py:
     id: 0895ae3c13f6
     last_write_checksum: sha1:6fd6994a95d22c5c869bb5a30838b4d867a39a67
@@ -18043,8 +18071,8 @@ trackedFiles:
     pristine_git_object: d097d5561ca08284e83a5a0d72bf0c223adc2c1f
   src/textql_sdk/ontology_sdk.py:
     id: c1b44df11f55
-    last_write_checksum: sha1:c8e58803470c29682e4f6ffe15cf1eb2e45e147f
-    pristine_git_object: a6af9e90f43554e73722498e185dcb39483dca79
+    last_write_checksum: sha1:58f4ed84f4fb8046adaf2e159b60b88096a0084b
+    pristine_git_object: ce4bed581892ce0ee5f4718b733422380ebdb56c
   src/textql_sdk/playbooks.py:
     id: df6c411cdb9f
     last_write_checksum: sha1:27cf34a783f05a0e284f2e87f216e9ff8d119f6f
@@ -18604,7 +18632,7 @@ examples:
         header:
           Connect-Protocol-Version: "1"
       requestBody:
-        application/json: {"after": "2023-01-15T01:30:15.01Z"}
+        application/json: {"after": "2023-01-15T01:30:15.01Z", "before": "2023-01-15T01:30:15.01Z"}
       responses:
         "200":
           application/json: {"entries": [{"createdAt": "2023-01-15T01:30:15.01Z"}]}
@@ -29554,4 +29582,21 @@ examples:
           application/json: {"patch": {"createdAt": "2023-01-15T01:30:15.01Z", "updatedAt": "2023-01-15T01:30:15.01Z"}}
         default:
           application/json: {"code": "not_found"}
+  OntologyManagementService_FilePatch:
+    speakeasy-default-ontology-management-service-file-patch:
+      parameters:
+        header:
+          Connect-Protocol-Version: "1"
+      requestBody:
+        application/json: {}
+      responses:
+        "200":
+          application/json: {}
+        default:
+          application/json: {"code": "not_found"}
 examplesVersion: 1.0.2
+releaseNotes: |
+  ## Python SDK Changes:
+  * `textql.ontology.file_patch()`: **Added**
+  * `textql.audit_logs.list()`:  `request.before` **Added**
+  * `textql.slack.list_installations()`:  `response.installations[].needs_reconnect` **Added**

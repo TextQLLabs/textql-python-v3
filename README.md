@@ -446,6 +446,7 @@ with Textql(
 * [delete_file](docs/sdks/ontologysdk/README.md#delete_file) - DeleteOntologyFile
 * [deny_patch](docs/sdks/ontologysdk/README.md#deny_patch) - DenyPatch
 * [exchange_github_code](docs/sdks/ontologysdk/README.md#exchange_github_code) - ExchangeOntologyGithubCode
+* [file_patch](docs/sdks/ontologysdk/README.md#file_patch) - FilePatch is the author's act on their own Draft: the patch opens and lands on the  author's standing when they can write every touched path and the folder's count  is met; otherwise it stays open with the author's signature counted (when an Approver)  and the patch's Approvers are asked to review. Author-only, Draft-only.
 * [finalize_file_upload](docs/sdks/ontologysdk/README.md#finalize_file_upload) - FinalizeOntologyFileUpload
 * [get_codeowner_coverage](docs/sdks/ontologysdk/README.md#get_codeowner_coverage) - GetCodeownerCoverage
 * [get_config_export_capabilities](docs/sdks/ontologysdk/README.md#get_config_export_capabilities) - GetConfigExportCapabilities

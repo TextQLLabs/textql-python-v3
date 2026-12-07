@@ -17,6 +17,7 @@
 * [delete_file](#delete_file) - DeleteOntologyFile
 * [deny_patch](#deny_patch) - DenyPatch
 * [exchange_github_code](#exchange_github_code) - ExchangeOntologyGithubCode
+* [file_patch](#file_patch) - FilePatch is the author's act on their own Draft: the patch opens and lands on the  author's standing when they can write every touched path and the folder's count  is met; otherwise it stays open with the author's signature counted (when an Approver)  and the patch's Approvers are asked to review. Author-only, Draft-only.
 * [finalize_file_upload](#finalize_file_upload) - FinalizeOntologyFileUpload
 * [get_codeowner_coverage](#get_codeowner_coverage) - GetCodeownerCoverage
 * [get_config_export_capabilities](#get_config_export_capabilities) - GetConfigExportCapabilities
@@ -626,6 +627,52 @@ with Textql(
 ### Response
 
 **[models.OntologyManagementServiceExchangeOntologyGithubCodeResponse](../../models/ontologymanagementserviceexchangeontologygithubcoderesponse.md)**
+
+### Errors
+
+| Error Type                | Status Code               | Content Type              |
+| ------------------------- | ------------------------- | ------------------------- |
+| errors.TextqlDefaultError | 4XX, 5XX                  | \*/\*                     |
+
+## file_patch
+
+FilePatch is the author's act on their own Draft: the patch opens and lands on the
+ author's standing when they can write every touched path and the folder's count
+ is met; otherwise it stays open with the author's signature counted (when an Approver)
+ and the patch's Approvers are asked to review. Author-only, Draft-only.
+
+### Example Usage
+
+<!-- UsageSnippet language="python" operationID="OntologyManagementService_FilePatch" method="post" path="/textql.rpc.public.patches.OntologyManagementService/FilePatch" -->
+```python
+import os
+from textql_sdk import Textql
+
+
+with Textql(
+    api_key=os.getenv("TEXTQL_API_KEY"),
+) as textql:
+
+    res = textql.ontology.file_patch()
+
+    # Handle response
+    print(res)
+
+```
+
+### Parameters
+
+| Parameter                                                           | Type                                                                | Required                                                            | Description                                                         |
+| ------------------------------------------------------------------- | ------------------------------------------------------------------- | ------------------------------------------------------------------- | ------------------------------------------------------------------- |
+| `connect_timeout_ms`                                                | *Optional[float]*                                                   | :heavy_minus_sign:                                                  | N/A                                                                 |
+| `patch_id`                                                          | *Optional[str]*                                                     | :heavy_minus_sign:                                                  | N/A                                                                 |
+| `expected_git_ref`                                                  | *Optional[str]*                                                     | :heavy_minus_sign:                                                  | N/A                                                                 |
+| `for_review`                                                        | *Optional[bool]*                                                    | :heavy_minus_sign:                                                  | N/A                                                                 |
+| `retries`                                                           | [Optional[utils.RetryConfig]](../../models/utils/retryconfig.md)    | :heavy_minus_sign:                                                  | Configuration to override the default retry behavior of the client. |
+
+### Response
+
+**[models.OntologyManagementServiceFilePatchResponse](../../models/ontologymanagementservicefilepatchresponse.md)**
 
 ### Errors
 

@@ -15,14 +15,14 @@ from typing_extensions import NotRequired, TypedDict
 
 class TextqlRPCPublicSandboxExecToolAvailabilityTypedDict(TypedDict):
     tool: NotRequired[str]
-    r"""\"python\" | \"bash\" | \"sql\" """
+    r"""\"python\" | \"bash\" | \"sql\" | \"ontology_actions\" """
     enabled: NotRequired[bool]
     reason: NotRequired[str]
 
 
 class TextqlRPCPublicSandboxExecToolAvailability(BaseModel):
     tool: Optional[str] = None
-    r"""\"python\" | \"bash\" | \"sql\" """
+    r"""\"python\" | \"bash\" | \"sql\" | \"ontology_actions\" """
 
     enabled: Optional[bool] = None
 

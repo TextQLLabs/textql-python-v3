@@ -113,6 +113,7 @@ class TextqlRPCPublicSlackInstallationTypedDict(TypedDict):
     """
     name: NotRequired[Nullable[str]]
     r"""Workspace name (fetched from Slack API)"""
+    needs_reconnect: NotRequired[Nullable[bool]]
 
 
 class TextqlRPCPublicSlackInstallation(BaseModel):
@@ -213,13 +214,17 @@ class TextqlRPCPublicSlackInstallation(BaseModel):
     name: OptionalNullable[str] = UNSET
     r"""Workspace name (fetched from Slack API)"""
 
+    needs_reconnect: Annotated[
+        OptionalNullable[bool], pydantic.Field(alias="needsReconnect")
+    ] = UNSET
+
     @model_serializer(mode="wrap")
     def _serialize_model_with_info(self, handler, info):
         return serialize_with_info(self.serialize_model, handler, info)
 
     def serialize_model(self, handler):
-        optional_fields = set(["teamId", "createdAt", "name"])
-        nullable_fields = set(["name"])
+        optional_fields = set(["teamId", "createdAt", "name", "needsReconnect"])
+        nullable_fields = set(["name", "needsReconnect"])
         exclude_none = current_exclude_none()
         skip_filtered = exclude_none is False or current_filtered_dump()
         serialized = handler(self)
