@@ -14,7 +14,7 @@ targets:
         sourceRevisionDigest: sha256:748000b26b5c0fe4fe598d51b32fb7de77c9a639443f59aa3745c8ffc9d0738d
         sourceBlobDigest: sha256:de3116eb3fcd85d5a945f3834e0bc679cbedf7207a11a93af52bf501e4eb50f0
         codeSamplesNamespace: textql-api-python-code-samples
-        codeSamplesRevisionDigest: sha256:0956a438b6c35c0ac738e0f71f040cbbcabed7e38204b21c420503b7f150525e
+        codeSamplesRevisionDigest: sha256:35e6ab3e3858858e8dcadc5d9e3a97c7061cd723602de03edb92f67bfec4c5c5
 workflow:
     workflowVersion: 1.0.0
     speakeasyVersion: latest
