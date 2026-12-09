@@ -35,7 +35,7 @@ generation:
     generateNewTests: true
     skipResponseBodyAssertions: false
 python:
-  version: 1.1.51
+  version: 1.1.52
   additionalDependencies:
     dev:
       types-protobuf: '>=6.31'
