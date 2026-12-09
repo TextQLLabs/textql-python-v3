@@ -3,17 +3,17 @@ id: 140336b3-3873-4a19-9c47-b02749d85f10
 management:
   docChecksum: 5dc648a5850976b0f2f04fc3fbd82984
   docVersion: 1.0.0
-  speakeasyVersion: 1.813.4
-  generationVersion: 2.969.7
-  releaseVersion: 1.1.51
-  configChecksum: e8b4621ad63dda2e463c9c60692e7694
+  speakeasyVersion: 1.814.2
+  generationVersion: 2.970.2
+  releaseVersion: 1.1.52
+  configChecksum: 1c64d2991f6968b16e28273f5e398cca
   repoURL: https://github.com/TextQLLabs/textql-python-v3.git
   installationURL: https://github.com/TextQLLabs/textql-python-v3.git
   published: true
 persistentEdits:
-  generation_id: 82b3bf00-64b1-49dc-9863-cd27fc83bdf9
-  pristine_commit_hash: 7000863f9f86abe3afb6d6c7541167014da5175a
-  pristine_tree_hash: 0192bbfea587de2f0ddd63b0b584af91b64cd033
+  generation_id: 2a37a43d-ed43-44a3-9d7c-125f11acfdb5
+  pristine_commit_hash: c1515da5c2b1b16aec3b9c68bd3f0bfbc9de70f2
+  pristine_tree_hash: c03adcf9afb317a82529eb4cce226c532a068bb2
 features:
   python:
     additionalDependencies: 1.1.0
@@ -10719,8 +10719,8 @@ trackedFiles:
     pristine_git_object: d45dd3dfed8f57c8dde47774f645a4eb9575ba90
   pyproject.toml:
     id: 5d07e7d72637
-    last_write_checksum: sha1:bd8797930fb5591c1a278d7621ba7bea21445e58
-    pristine_git_object: 61da858755e4005213f97699ccfa55f269855976
+    last_write_checksum: sha1:db1d3666cd4772b5b2c3f20db847732c46869c53
+    pristine_git_object: 10fe1cda53554ea249dc5f6f58d5b6fd2802cb1e
   scripts/prepare_readme.py:
     id: e0c5957a6035
     last_write_checksum: sha1:d5a0f1ce09f7b890340fdb6f26345fce7dc9a70d
@@ -10747,8 +10747,8 @@ trackedFiles:
     pristine_git_object: a9e63d694ae036ae9a43efc262dd124a2e1062e7
   src/textql_sdk/_version.py:
     id: "226928447e58"
-    last_write_checksum: sha1:e3b633bc6e39ba33482264de475fda1818ef0424
-    pristine_git_object: 80089cdf2b4e53db121fca14e91f3ab6716060be
+    last_write_checksum: sha1:232378b97ebdff8b88d0a95bc34fb7748b66f486
+    pristine_git_object: d9f0429d3fab72da78891360e98a526a956f4004
   src/textql_sdk/agents.py:
     id: 4ff492529583
     last_write_checksum: sha1:1060e715fa620b53bea0513649eda965460e904d

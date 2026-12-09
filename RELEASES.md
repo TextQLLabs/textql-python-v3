@@ -749,3 +749,13 @@ Based on:
 - [python v1.1.51] .
 ### Releases
 - [PyPI v1.1.51] https://pypi.org/project/textql-sdk/1.1.51 - .
+
+## 2026-12-09 17:11:48
+### Changes
+Based on:
+- OpenAPI Doc  
+- Speakeasy CLI 1.814.2 (2.970.2) https://github.com/speakeasy-api/speakeasy
+### Generated
+- [python v1.1.52] .
+### Releases
+- [PyPI v1.1.52] https://pypi.org/project/textql-sdk/1.1.52 - .
