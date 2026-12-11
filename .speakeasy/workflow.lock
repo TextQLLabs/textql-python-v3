@@ -1,9 +1,9 @@
-speakeasyVersion: 1.814.2
+speakeasyVersion: 1.814.3
 sources:
     TextQL API:
         sourceNamespace: textql-api
-        sourceRevisionDigest: sha256:748000b26b5c0fe4fe598d51b32fb7de77c9a639443f59aa3745c8ffc9d0738d
-        sourceBlobDigest: sha256:de3116eb3fcd85d5a945f3834e0bc679cbedf7207a11a93af52bf501e4eb50f0
+        sourceRevisionDigest: sha256:772871cbb5b84ee18b21c2e70e75aabc3a68fb3e96ac07d3970c87d31bcf383d
+        sourceBlobDigest: sha256:8e8f5d337a1d7673a16e6e958bbeafe8bce569b3bb7d5e2b9dc83da18f912195
         tags:
             - latest
             - 1.0.0
@@ -11,10 +11,10 @@ targets:
     textql:
         source: TextQL API
         sourceNamespace: textql-api
-        sourceRevisionDigest: sha256:748000b26b5c0fe4fe598d51b32fb7de77c9a639443f59aa3745c8ffc9d0738d
-        sourceBlobDigest: sha256:de3116eb3fcd85d5a945f3834e0bc679cbedf7207a11a93af52bf501e4eb50f0
+        sourceRevisionDigest: sha256:772871cbb5b84ee18b21c2e70e75aabc3a68fb3e96ac07d3970c87d31bcf383d
+        sourceBlobDigest: sha256:8e8f5d337a1d7673a16e6e958bbeafe8bce569b3bb7d5e2b9dc83da18f912195
         codeSamplesNamespace: textql-api-python-code-samples
-        codeSamplesRevisionDigest: sha256:3bbf15c83dd5cd13fde9c233162b2e96fe178f257da6b2e7ed6e21c11a7ec4b2
+        codeSamplesRevisionDigest: sha256:918b5f93990c5c84dc5332b74b339d2302b574e0d5c5ad7d28b90ae57e14ab7f
 workflow:
     workflowVersion: 1.0.0
     speakeasyVersion: latest

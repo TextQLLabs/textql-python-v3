@@ -34145,6 +34145,16 @@ components:
         updatedAt:
           title: updated_at
           $ref: '#/components/schemas/google.protobuf.Timestamp'
+        kind:
+          type: string
+          title: kind
+        state:
+          type: string
+          title: state
+        createdBy:
+          type: string
+          title: created_by
+          nullable: true
       title: ContextPatchAutoApproveRule
       additionalProperties: false
     textql.rpc.public.patches.ContextPatchAutoApproveRuleInput:
@@ -36004,6 +36014,12 @@ components:
           type: string
           title: new_content
           nullable: true
+        oldMode:
+          type: string
+          title: old_mode
+        newMode:
+          type: string
+          title: new_mode
       title: PatchDiff
       additionalProperties: false
     textql.rpc.public.patches.PatchHunk:
