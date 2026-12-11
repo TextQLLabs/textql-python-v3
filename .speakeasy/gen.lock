@@ -5,15 +5,15 @@ management:
   docVersion: 1.0.0
   speakeasyVersion: 1.814.3
   generationVersion: 2.973.1
-  releaseVersion: 1.1.53
-  configChecksum: 6977c441d8c96507373d666ed6e0f23e
+  releaseVersion: 1.1.54
+  configChecksum: 11d2b5fb76e8c848bb876461a690abbe
   repoURL: https://github.com/TextQLLabs/textql-python-v3.git
   installationURL: https://github.com/TextQLLabs/textql-python-v3.git
   published: true
 persistentEdits:
-  generation_id: 190c65cc-35b1-4d26-9a60-3243b81609f0
-  pristine_commit_hash: bd668ffa7803855013b09f602b50c47e5d060155
-  pristine_tree_hash: f1334b336ca837e649a89f6983f7d2e060e503dc
+  generation_id: c3c7e815-aafe-4d61-9dff-9ee3b037ab26
+  pristine_commit_hash: 3f94cd9257bf348d8ef82939096120663e286e45
+  pristine_tree_hash: 90edf25211ba8613f7388e9304f5eb2a5dade337
 features:
   python:
     additionalDependencies: 1.1.0
@@ -10719,8 +10719,8 @@ trackedFiles:
     pristine_git_object: d45dd3dfed8f57c8dde47774f645a4eb9575ba90
   pyproject.toml:
     id: 5d07e7d72637
-    last_write_checksum: sha1:af42e0b60fc3d3f82e28a52ef681d65c6c994713
-    pristine_git_object: ac662636a54a2461e8a9ec409389635d7715adae
+    last_write_checksum: sha1:e7e5d181cb28b8033c0d9469412ff7bcd7e2e369
+    pristine_git_object: 7b857bdf9a7959627218fe5deea69c5040107207
   scripts/prepare_readme.py:
     id: e0c5957a6035
     last_write_checksum: sha1:d5a0f1ce09f7b890340fdb6f26345fce7dc9a70d
@@ -10747,8 +10747,8 @@ trackedFiles:
     pristine_git_object: a9e63d694ae036ae9a43efc262dd124a2e1062e7
   src/textql_sdk/_version.py:
     id: "226928447e58"
-    last_write_checksum: sha1:5bfb2357951734ba1ff6ddaa7c6cbecdb968fd9a
-    pristine_git_object: ada23858ba2ab16e10f42cd30c157100e12771f9
+    last_write_checksum: sha1:d2f13ca1725f9d673413480dcbddc0456625b724
+    pristine_git_object: d89695d83c5a7e42e45e8870c15595835cc163fa
   src/textql_sdk/agents.py:
     id: 4ff492529583
     last_write_checksum: sha1:1060e715fa620b53bea0513649eda965460e904d
@@ -29595,27 +29595,3 @@ examples:
         default:
           application/json: {"code": "not_found"}
 examplesVersion: 1.0.2
-releaseNotes: |
-  ## Python SDK Changes:
-  * `textql.chats.attach_app()`:  `response.cell.union(patch_cell).patch_cell.diffs[]` **Changed**
-  * `textql.chats.attach_dashboard()`:  `response.cell.union(patch_cell).patch_cell.diffs[]` **Changed**
-  * `textql.chats.attach_dataset()`:  `response.cell.union(patch_cell).patch_cell.diffs[]` **Changed**
-  * `textql.chats.check_streamlit_health()`:  `response.cell.union(patch_cell).patch_cell.diffs[]` **Changed**
-  * `textql.chats.get_history()`:  `response.cells[].union(patch_cell).patch_cell.diffs[]` **Changed**
-  * `textql.chats.poll_events()`:  `response.events[].union(cell).cell.union(patch_cell).patch_cell.diffs[]` **Changed**
-  * `textql.chats.query_one_shot()`:  `response.cells[].union(patch_cell).patch_cell.diffs[]` **Changed**
-  * `textql.chats.run()`:  `response.cells[].union(patch_cell).patch_cell.diffs[]` **Changed**
-  * `textql.observability.get_check_record_fix()`:  `response.fix_patch_cell.union(patch_cell).patch_cell.diffs[]` **Changed**
-  * `textql.observability.get_thread_warnings()`:  `response.warnings_by_chat.Map<textql.rpc.public.observe.ThreadWarningList>.warnings[].fix_patch_cell.union(patch_cell).patch_cell.diffs[]` **Changed**
-  * `textql.ontology.create_context_patch_auto_approve_rule()`:  `response.rule` **Changed**
-  * `textql.ontology.get_patch()`:  `response.diffs[]` **Changed**
-  * `textql.ontology.get_patch_by_number()`:  `response.diffs[]` **Changed**
-  * `textql.ontology.list_context_patch_auto_approve_rules()`:  `response.rules[]` **Changed**
-  * `textql.ontology.list_patches()`:  `response.patches[].diffs[]` **Changed**
-  * `textql.ontology.propose_change()`:  `response.patch.diffs[]` **Changed**
-  * `textql.ontology.revert_patch()`:  `response.revert_patch.diffs[]` **Changed**
-  * `textql.ontology.save_all_objects_as_config()`:  `response.patch.diffs[]` **Changed**
-  * `textql.ontology.save_object_as_config()`:  `response.patch.diffs[]` **Changed**
-  * `textql.ontology.update_context_patch_auto_approve_rule()`:  `response.rule` **Changed**
-  * `textql.sandbox.diff_ontology_changes()`:  `response.diffs[]` **Changed**
-  * `textql.sandbox.propose_ontology_changes()`:  `response.diffs[]` **Changed**
