@@ -48,6 +48,8 @@ class TextqlRPCPublicPatchesPatchDiffTypedDict(TypedDict):
     old_content: NotRequired[Nullable[str]]
     r"""optional: provide full file content for easy navigation"""
     new_content: NotRequired[Nullable[str]]
+    old_mode: NotRequired[str]
+    new_mode: NotRequired[str]
 
 
 class TextqlRPCPublicPatchesPatchDiff(BaseModel):
@@ -82,6 +84,10 @@ class TextqlRPCPublicPatchesPatchDiff(BaseModel):
         OptionalNullable[str], pydantic.Field(alias="newContent")
     ] = UNSET
 
+    old_mode: Annotated[Optional[str], pydantic.Field(alias="oldMode")] = None
+
+    new_mode: Annotated[Optional[str], pydantic.Field(alias="newMode")] = None
+
     @model_serializer(mode="wrap")
     def _serialize_model_with_info(self, handler, info):
         return serialize_with_info(self.serialize_model, handler, info)
@@ -102,6 +108,8 @@ class TextqlRPCPublicPatchesPatchDiff(BaseModel):
                 "isDelete",
                 "oldContent",
                 "newContent",
+                "oldMode",
+                "newMode",
             ]
         )
         nullable_fields = set(["oldContent", "newContent"])
