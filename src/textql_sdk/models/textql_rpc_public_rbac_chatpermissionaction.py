@@ -12,6 +12,7 @@ TextqlRPCPublicRbacChatPermissionAction = Union[
         "CHAT_ACTION_READ_PRIVATE",
         "CHAT_ACTION_WRITE",
         "CHAT_ACTION_WRITE_PRIVATE",
+        "CHAT_ACTION_SHARE",
     ],
     UnrecognizedStr,
 ]

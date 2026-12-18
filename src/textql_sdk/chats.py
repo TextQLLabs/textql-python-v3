@@ -2361,6 +2361,7 @@ class Chats(BaseSDK):
         model_name: OptionalNullable[str] = UNSET,
         harness: OptionalNullable[str] = UNSET,
         harness_endpoint_id: OptionalNullable[str] = UNSET,
+        ontology_branch_id: OptionalNullable[str] = UNSET,
         retries: OptionalNullable[utils.RetryConfig] = UNSET,
         server_url: Optional[str] = None,
         timeout_ms: Optional[int] = None,
@@ -2385,6 +2386,7 @@ class Chats(BaseSDK):
         :param model_name:
         :param harness:
         :param harness_endpoint_id:
+        :param ontology_branch_id:
         :param retries: Override the default retry configuration for this method
         :param server_url: Override the default server URL for this method
         :param timeout_ms: Override the default request timeout configuration for this method in milliseconds
@@ -2418,6 +2420,7 @@ class Chats(BaseSDK):
                 model_name=model_name,
                 harness=harness,
                 harness_endpoint_id=harness_endpoint_id,
+                ontology_branch_id=ontology_branch_id,
             ),
         )
 
@@ -2509,6 +2512,7 @@ class Chats(BaseSDK):
         model_name: OptionalNullable[str] = UNSET,
         harness: OptionalNullable[str] = UNSET,
         harness_endpoint_id: OptionalNullable[str] = UNSET,
+        ontology_branch_id: OptionalNullable[str] = UNSET,
         retries: OptionalNullable[utils.RetryConfig] = UNSET,
         server_url: Optional[str] = None,
         timeout_ms: Optional[int] = None,
@@ -2533,6 +2537,7 @@ class Chats(BaseSDK):
         :param model_name:
         :param harness:
         :param harness_endpoint_id:
+        :param ontology_branch_id:
         :param retries: Override the default retry configuration for this method
         :param server_url: Override the default server URL for this method
         :param timeout_ms: Override the default request timeout configuration for this method in milliseconds
@@ -2566,6 +2571,7 @@ class Chats(BaseSDK):
                 model_name=model_name,
                 harness=harness,
                 harness_endpoint_id=harness_endpoint_id,
+                ontology_branch_id=ontology_branch_id,
             ),
         )
 

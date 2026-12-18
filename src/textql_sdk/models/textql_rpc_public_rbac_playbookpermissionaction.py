@@ -12,6 +12,7 @@ TextqlRPCPublicRbacPlaybookPermissionAction = Union[
         "PLAYBOOK_ACTION_READ_PRIVATE",
         "PLAYBOOK_ACTION_WRITE",
         "PLAYBOOK_ACTION_WRITE_PRIVATE",
+        "PLAYBOOK_ACTION_SHARE",
     ],
     UnrecognizedStr,
 ]

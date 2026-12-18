@@ -12,6 +12,7 @@ TextqlRPCPublicRbacAgentPermissionAction = Union[
         "AGENT_ACTION_READ_PRIVATE",
         "AGENT_ACTION_WRITE",
         "AGENT_ACTION_WRITE_PRIVATE",
+        "AGENT_ACTION_SHARE",
     ],
     UnrecognizedStr,
 ]

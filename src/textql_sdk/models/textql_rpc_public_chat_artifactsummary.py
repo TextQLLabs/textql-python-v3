@@ -121,6 +121,7 @@ class TextqlRPCPublicChatArtifactSummaryTypedDict(TypedDict):
     """
     thumbnail_url: NotRequired[Nullable[str]]
     r"""Small preview if available"""
+    file_key: NotRequired[str]
 
 
 class TextqlRPCPublicChatArtifactSummary(BaseModel):
@@ -232,12 +233,16 @@ class TextqlRPCPublicChatArtifactSummary(BaseModel):
     ] = UNSET
     r"""Small preview if available"""
 
+    file_key: Annotated[Optional[str], pydantic.Field(alias="fileKey")] = None
+
     @model_serializer(mode="wrap")
     def _serialize_model_with_info(self, handler, info):
         return serialize_with_info(self.serialize_model, handler, info)
 
     def serialize_model(self, handler):
-        optional_fields = set(["id", "name", "type", "createdAt", "thumbnailUrl"])
+        optional_fields = set(
+            ["id", "name", "type", "createdAt", "thumbnailUrl", "fileKey"]
+        )
         nullable_fields = set(["thumbnailUrl"])
         exclude_none = current_exclude_none()
         skip_filtered = exclude_none is False or current_filtered_dump()

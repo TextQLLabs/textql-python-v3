@@ -12,6 +12,7 @@ TextqlRPCPublicRbacDatasetPermissionAction = Union[
         "DATASET_ACTION_READ_PRIVATE",
         "DATASET_ACTION_WRITE",
         "DATASET_ACTION_WRITE_PRIVATE",
+        "DATASET_ACTION_SHARE",
     ],
     UnrecognizedStr,
 ]
