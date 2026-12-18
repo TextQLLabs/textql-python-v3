@@ -19,3 +19,4 @@ This is an open enum. Unrecognized values will not fail type checks.
 - `"CHAT_ACTION_READ_PRIVATE"`
 - `"CHAT_ACTION_WRITE"`
 - `"CHAT_ACTION_WRITE_PRIVATE"`
+- `"CHAT_ACTION_SHARE"`

@@ -1,19 +1,19 @@
 lockVersion: 2.0.0
 id: 140336b3-3873-4a19-9c47-b02749d85f10
 management:
-  docChecksum: 5dc648a5850976b0f2f04fc3fbd82984
+  docChecksum: fc63e9622b9796c76fdcf58a7bff2be8
   docVersion: 1.0.0
-  speakeasyVersion: 1.814.4
-  generationVersion: 2.973.3
-  releaseVersion: 1.1.55
-  configChecksum: 14c74cede170e1962756bf05f8014647
+  speakeasyVersion: 1.814.7
+  generationVersion: 2.973.8
+  releaseVersion: 1.1.56
+  configChecksum: 1a203301fe17842810c0fbe2f3788999
   repoURL: https://github.com/TextQLLabs/textql-python-v3.git
   installationURL: https://github.com/TextQLLabs/textql-python-v3.git
   published: true
 persistentEdits:
-  generation_id: 48d9f630-4044-48b3-a596-0fbd860eaf75
-  pristine_commit_hash: ea844b4156910ec5b90368c9ba59edc0b2fdb1bf
-  pristine_tree_hash: e8869bcf53d5d83a2d87179e8026d3d7336260aa
+  generation_id: 9f331b66-474d-404f-928a-382ffd2effa4
+  pristine_commit_hash: 03916a6216cb798d5ac10582c53b6a199ceb4d80
+  pristine_tree_hash: a466979905038a7df4d49d6744da93079909b2a9
 features:
   python:
     additionalDependencies: 1.1.0
@@ -5659,8 +5659,8 @@ trackedFiles:
     pristine_git_object: 70d6e873f8e14b4ee6b478f1387a07c6cd9d03f3
   docs/models/textqlrpcpublicchatartifactsummary.md:
     id: 8e9c544376b6
-    last_write_checksum: sha1:ffd934841dbab149bd406c63973cecf82ddca262
-    pristine_git_object: 2493520049b7a94d092458cd335df7e7b6136c94
+    last_write_checksum: sha1:0c5ef862c2f7629bd1ef9c2899a8a266457738be
+    pristine_git_object: b787da5b1478093c4e83864ae368b70881ed4f1f
   docs/models/textqlrpcpublicchatartifacttype.md:
     id: 213f099fd0e9
     last_write_checksum: sha1:985de12ddb37374fbe505247e7acfc5b8f82c838
@@ -5979,8 +5979,8 @@ trackedFiles:
     pristine_git_object: 2f23632c04d2db841682636c4483acb975b90925
   docs/models/textqlrpcpublicchatchat.md:
     id: 4169a2c3b876
-    last_write_checksum: sha1:c77441430bec12c15a34b16221ec261767983b1c
-    pristine_git_object: 08564d6391e50843b40f1d7ff31cdf68f8f4d656
+    last_write_checksum: sha1:a9b4ad49c54a09bf146e9f8d2d30c06cdba3e0b9
+    pristine_git_object: 4474c8831d61d7152f767eb7a34f468a7c1c1767
   docs/models/textqlrpcpublicchatchatexecutiontiming.md:
     id: b2c072b983f8
     last_write_checksum: sha1:65c3df46b3e01e55b8afbfa6332d19579cc2b4a3
@@ -6035,8 +6035,8 @@ trackedFiles:
     pristine_git_object: 4ff46c7a291275af916d736ff31f1a8c9c7c345c
   docs/models/textqlrpcpublicchatcreaterequest.md:
     id: 5eb9e1d5e9fb
-    last_write_checksum: sha1:8fc9f1fb900ed9ca0e33de3da7a39d683bac86a8
-    pristine_git_object: 79bf077a6a27fc767e3c57965e724d863889465c
+    last_write_checksum: sha1:cc2e6c0f10d91481bcaa5685446819b941d7501b
+    pristine_git_object: 51d868ebe3abc774b4706c4d531c986797ad0258
   docs/models/textqlrpcpublicchatcreateresponse.md:
     id: 766b5c6feb93
     last_write_checksum: sha1:829e04e8dd220b7928d225f2a7379e1fed555952
@@ -6219,8 +6219,8 @@ trackedFiles:
     pristine_git_object: 0f92ca5e018cc811f41612788240c3db1767bd8e
   docs/models/textqlrpcpublicchatllmmodel.md:
     id: 250bb4e00bcc
-    last_write_checksum: sha1:0d3cf3541e3058d0aaba16568eb0fe0b6aeccd7e
-    pristine_git_object: 5ee713f16147e01ee49d67524d684d77d41a9ccf
+    last_write_checksum: sha1:62f11906b8419d664fe532e961c0951546cfb027
+    pristine_git_object: 837cb57cd756307068e0452f72b06d46160eb7a7
   docs/models/textqlrpcpublicchatllmusage.md:
     id: ecc4cb95a86e
     last_write_checksum: sha1:542a8f43a9886ade316b4373036a1df8c491f765
@@ -8011,8 +8011,8 @@ trackedFiles:
     pristine_git_object: 762dba8b8122b048351c0ce1d0fce626e494f141
   docs/models/textqlrpcpublicpatchescontextpatchautoapproverule.md:
     id: fdd160baaf7a
-    last_write_checksum: sha1:7a21fa30be0529e5a6b2a4766c063f68920ac026
-    pristine_git_object: dff4a385030c2fcf393d1ecd6ffd5e2bd3848444
+    last_write_checksum: sha1:e27b19de4dc7b7d644af2f2575b051a206535cf5
+    pristine_git_object: e971b944425f9cd4089c932b6513bffedcdfcd41
   docs/models/textqlrpcpublicpatchescontextpatchautoapproveruleinput.md:
     id: c04da6d5b0b0
     last_write_checksum: sha1:3da7b5c06ebae317e49c3f2512bdfb81786a2181
@@ -8475,8 +8475,8 @@ trackedFiles:
     pristine_git_object: de7a19fc56828a0bd0b0423f7268db2afb0f5f20
   docs/models/textqlrpcpublicpatchespatchdiff.md:
     id: eba3189e6599
-    last_write_checksum: sha1:acd9285ed7f05d9d61a0a5e6a5e52d75676461a9
-    pristine_git_object: b07e608c8abd2b9bdcbc5b2e3c667f47ebea155d
+    last_write_checksum: sha1:74b0eadd7187795ec052cafdcae631d56aef99f8
+    pristine_git_object: 6a44ceaeb58f3feb43c2ff7dc98560f25471a809
   docs/models/textqlrpcpublicpatchespatchhunk.md:
     id: d6b3bd4918b9
     last_write_checksum: sha1:3a3f1113ca256886384caa132bc7ef62f57e5ce7
@@ -9183,8 +9183,8 @@ trackedFiles:
     pristine_git_object: 8ca8fc82557d1ad4e14ce5d16eae5d252c197f4a
   docs/models/textqlrpcpublicrbacagentpermissionaction.md:
     id: 18e38494aae2
-    last_write_checksum: sha1:150cbb5b855bc6bdcb1c575d6caa0411c6c301a7
-    pristine_git_object: fdd87ddf64d709fb970104f5c80d42fac871781c
+    last_write_checksum: sha1:bac1bb8632d37c3adcc9be3757c198db89a06f0f
+    pristine_git_object: 57c381b4ddf4e37bcf025e3b3276927bab254a8e
   docs/models/textqlrpcpublicrbacapiaccesskeypermissionaction.md:
     id: 31a06bfc8ab9
     last_write_checksum: sha1:b46ee1fc42f0859cbdb9e43206f7e100dca53652
@@ -9247,8 +9247,8 @@ trackedFiles:
     pristine_git_object: efdffea0a868c4d7dfdcf39bcd6d3fdb37a06577
   docs/models/textqlrpcpublicrbacchatpermissionaction.md:
     id: 7f49314aa76c
-    last_write_checksum: sha1:ade0ce5b7c372f4ec561915ed8f418840d00c7d8
-    pristine_git_object: 1eff80e56ed94fb8379d74814feb92135754dc86
+    last_write_checksum: sha1:ca1def498d00706062789839f5128855a2301d4f
+    pristine_git_object: ebc9a53656651ace8d456d27a24a75744ecbee42
   docs/models/textqlrpcpublicrbacconnectorpermissionaction.md:
     id: c9639645fd61
     last_write_checksum: sha1:578c3bff30bc7cce793e1d107409dc2693b6e3b2
@@ -9307,12 +9307,12 @@ trackedFiles:
     pristine_git_object: 1f7db3934b8bcc1c930f58bc9e4a0b7d0abfdbee
   docs/models/textqlrpcpublicrbacdashboardpermissionaction.md:
     id: d205f00aab89
-    last_write_checksum: sha1:8c2b18cdcc902f67634dde4c31bcade99fc310e3
-    pristine_git_object: 5a74f4c86066845c8d902112e34d60bb52d4aea2
+    last_write_checksum: sha1:6df7f263e65045e060d29b4c68bb16b4e6cc21f0
+    pristine_git_object: 0f1cff0efc56b8283599e535a5e67754b460ecb0
   docs/models/textqlrpcpublicrbacdatasetpermissionaction.md:
     id: ededd6d99b68
-    last_write_checksum: sha1:9b30d6081aad3aca9e807605575a366a77d485a8
-    pristine_git_object: 86fca0d69208cf24aef4243c78386dcc9f1eba08
+    last_write_checksum: sha1:9c53126029bd5c682feeca0892ca59628d7d0f8d
+    pristine_git_object: e75b50fbb14560a986fd60aa40d6eae27e2988e6
   docs/models/textqlrpcpublicrbacdeleterolerequest.md:
     id: 79f77a227239
     last_write_checksum: sha1:9248cbd762e5be4f1083b2d25a5e85243bc06b1b
@@ -9523,8 +9523,8 @@ trackedFiles:
     pristine_git_object: 94fcbe1300cd5304a241e77da109212709b0e070
   docs/models/textqlrpcpublicrbacplaybookpermissionaction.md:
     id: 4fca6c987585
-    last_write_checksum: sha1:283ef56d57f87fc616346718cf683aeac95f35d9
-    pristine_git_object: d8da021b3e9aef7307e92fbcdfbdfab12d226e8d
+    last_write_checksum: sha1:f96ec74eb8178f75ded3de31772773f05fa9c6eb
+    pristine_git_object: 0321b9c5c01a87ddad177d7c71d860e9b2bd4984
   docs/models/textqlrpcpublicrbacrejectaccessrequestrequest.md:
     id: 89605a284239
     last_write_checksum: sha1:27553bd5eba4ddd1489b2268443b6639c97b21d9
@@ -10627,8 +10627,8 @@ trackedFiles:
     pristine_git_object: 6b7c23555ec4e81a321e9f00d72e0d7fbe6db9a7
   docs/sdks/chats/README.md:
     id: ea139ac0a476
-    last_write_checksum: sha1:7171153fdb00deb5b4546e9d59aa97e523f9ffcb
-    pristine_git_object: 3c35d2f8d6da75167d59c6c81b8a487c76e31f6b
+    last_write_checksum: sha1:b1f6e1e4394edb376d389f94e1a758543cbce2e4
+    pristine_git_object: 8b0e3e94c0b6900cff155775c0096cbeeba2111d
   docs/sdks/connectors/README.md:
     id: 7633a87d946d
     last_write_checksum: sha1:b052ca069a9c0a7d271abe21a6b12d9f7c875c08
@@ -10719,8 +10719,8 @@ trackedFiles:
     pristine_git_object: d45dd3dfed8f57c8dde47774f645a4eb9575ba90
   pyproject.toml:
     id: 5d07e7d72637
-    last_write_checksum: sha1:4f2d3ee4a471c390c9f48560a4c2034b8ade8a56
-    pristine_git_object: 523b3c4c95f67685232a0bef546b43772c90efe4
+    last_write_checksum: sha1:153c8c28de4e612f4fd9300bc43a10ead581edd6
+    pristine_git_object: 6b12aaab91f83753cb31a38619728df7184d32c7
   scripts/prepare_readme.py:
     id: e0c5957a6035
     last_write_checksum: sha1:d5a0f1ce09f7b890340fdb6f26345fce7dc9a70d
@@ -10747,8 +10747,8 @@ trackedFiles:
     pristine_git_object: a9e63d694ae036ae9a43efc262dd124a2e1062e7
   src/textql_sdk/_version.py:
     id: "226928447e58"
-    last_write_checksum: sha1:fa6671fe56f20af26c9cc5f2cc144dd9a2d41d7c
-    pristine_git_object: 4f095e91a9e250e5301e5dd4115fe73c84c0c96a
+    last_write_checksum: sha1:fee5554b44689d0d9dab418e2d04f117f2899fd5
+    pristine_git_object: 4bb8306e3cef641f8918af33c6e82ab428248c23
   src/textql_sdk/agents.py:
     id: 4ff492529583
     last_write_checksum: sha1:1060e715fa620b53bea0513649eda965460e904d
@@ -10771,8 +10771,8 @@ trackedFiles:
     pristine_git_object: 92ed65818f40afafbfb5a9dc6f2e0fef9e0228b4
   src/textql_sdk/chats.py:
     id: 592608eb13b1
-    last_write_checksum: sha1:2de47066ffa79e049fc0091616eff17d6d8beb3d
-    pristine_git_object: 4f0f79a8b576bb0128c953489520cf6728060c0e
+    last_write_checksum: sha1:4ae096a17b7e432496961e503d67f1b32ab0d245
+    pristine_git_object: c08c4091c1b86c58483c98177cee7b08671421fe
   src/textql_sdk/connectors.py:
     id: 44f63753a16d
     last_write_checksum: sha1:03f631c9402c5fd3fd96ef00835598ef9f3926e4
@@ -13707,8 +13707,8 @@ trackedFiles:
     pristine_git_object: 992eb7c9077ec8efe1c8a7984ced2858328b32c1
   src/textql_sdk/models/textql_rpc_public_chat_artifactsummary.py:
     id: 45bbb7c6aeaf
-    last_write_checksum: sha1:af96aacab75abd236956824ea0754727fbf52aac
-    pristine_git_object: 1dd6768e2ed4cd424d821d52001a72c17926561f
+    last_write_checksum: sha1:2fae6fd8da1f89f0885e3ab3a7779560a4165aba
+    pristine_git_object: b47b0145a7d37cc9b0094ea502401db35e2da3b2
   src/textql_sdk/models/textql_rpc_public_chat_artifacttype.py:
     id: dde109b26b9e
     last_write_checksum: sha1:a5e4b9f6cd0a9c7ada0e24f9ee43f46e9d85f73c
@@ -13779,8 +13779,8 @@ trackedFiles:
     pristine_git_object: eec64d79e84c726524a9aaa6b0fc18d44ac70325
   src/textql_sdk/models/textql_rpc_public_chat_chat.py:
     id: afc26b3ad032
-    last_write_checksum: sha1:67ffee8589d0169566f81a938510dc7ca74ad07d
-    pristine_git_object: 5f2daf96ee00daae9bf3f3ccda6fdba02f1e4060
+    last_write_checksum: sha1:462da2e7853db89031e221753a15055ef532e70d
+    pristine_git_object: 67fd91afb328b474284c9e74c7bf7aea64a1c62e
   src/textql_sdk/models/textql_rpc_public_chat_chatexecutiontiming.py:
     id: 96d30b081cd7
     last_write_checksum: sha1:823493187f0888bc3687c7b710c33e4da8f04b96
@@ -13827,8 +13827,8 @@ trackedFiles:
     pristine_git_object: 2e33e90ea3c81870c11888a5165fca0beafa3e63
   src/textql_sdk/models/textql_rpc_public_chat_createrequest.py:
     id: 758907b1aca9
-    last_write_checksum: sha1:903a6c3365dfbd8dd69f2726ec95063ea20367c1
-    pristine_git_object: 7a46f2511220eb98c8b2c23375adb96361cec037
+    last_write_checksum: sha1:1912b7642bfb161372d59480141e586a4a81841a
+    pristine_git_object: d66d0ad95f845a03b6aff2f7c8b2507265b8ae61
   src/textql_sdk/models/textql_rpc_public_chat_createresponse.py:
     id: b1c91883dc88
     last_write_checksum: sha1:325474eac8e19b686037d323cd997eb2f626b30e
@@ -13987,8 +13987,8 @@ trackedFiles:
     pristine_git_object: 31c0df9ef22673179bf6ffc3dce9337e2e9ead09
   src/textql_sdk/models/textql_rpc_public_chat_llmmodel.py:
     id: e334ecfa931c
-    last_write_checksum: sha1:45e6e3893dfd5110a992ee7a883a6e9755ebacc8
-    pristine_git_object: ea38d2bff4bfff882b0643c2fb40bbd1e1a85742
+    last_write_checksum: sha1:ef81da48f613d0500e9c6737b9a1b060378bd8f6
+    pristine_git_object: d289ea7da5f4e14ce9cc5940371cfa4d602a88df
   src/textql_sdk/models/textql_rpc_public_chat_llmusage.py:
     id: 3877f58cdf3c
     last_write_checksum: sha1:a7a487bfca7131a73a6b1cf43f9a4490b5de2c6e
@@ -15679,8 +15679,8 @@ trackedFiles:
     pristine_git_object: 4c9c9492cb0776f34e26131a698b9b392a0cdea9
   src/textql_sdk/models/textql_rpc_public_patches_contextpatchautoapproverule.py:
     id: 51adea02bf99
-    last_write_checksum: sha1:5468654388882457d582a408e20ea8b8eea623e8
-    pristine_git_object: 3de76ba3bdaeec1532e21fb5de8079b06790416e
+    last_write_checksum: sha1:0f0005096605361aa215fb803b2663acf4fe2667
+    pristine_git_object: 33e6580135b933e0343ee59f9734b42494b7ad17
   src/textql_sdk/models/textql_rpc_public_patches_contextpatchautoapproveruleinput.py:
     id: 2c2d4f270872
     last_write_checksum: sha1:f818a0fdef1f180501d0250db0dbb7295565ea7b
@@ -16131,8 +16131,8 @@ trackedFiles:
     pristine_git_object: 748e40b0c79a09dced0d26704bba78a5bf46f02c
   src/textql_sdk/models/textql_rpc_public_patches_patchdiff.py:
     id: dc5ce77f2ba8
-    last_write_checksum: sha1:80a3470550e907a9774bc50314caee4773bad74e
-    pristine_git_object: 5b554d2dd5d24c0426f4cd294993239a71ac610c
+    last_write_checksum: sha1:0919df402c796b480753bfb78abf6f01bc644ddd
+    pristine_git_object: 90d0a877ab709748892efc3ae0e40927db5d4035
   src/textql_sdk/models/textql_rpc_public_patches_patchhunk.py:
     id: 36e6e9ffe95b
     last_write_checksum: sha1:7f6c32efbef9cff8014e072ba10430e01285194b
@@ -16835,8 +16835,8 @@ trackedFiles:
     pristine_git_object: 54f577ed1e1f663813b18beb88fc276471463c9a
   src/textql_sdk/models/textql_rpc_public_rbac_agentpermissionaction.py:
     id: 320a1700f563
-    last_write_checksum: sha1:e221d2401398641b0dda6cef7216e15f00b7d1dd
-    pristine_git_object: d4843f69fc0c72dc99b41fb78eb50ba0a4aa2307
+    last_write_checksum: sha1:be275dde1aa66573e3f603eb9dda98629ab5fac7
+    pristine_git_object: c6329ea1adff1c9ac3bab4fb36619e3068e4bba7
   src/textql_sdk/models/textql_rpc_public_rbac_apiaccesskeypermissionaction.py:
     id: a63ad3ae6562
     last_write_checksum: sha1:7ceb08f639a9c20e1617f5b0a3c8373f5ec2cc08
@@ -16899,8 +16899,8 @@ trackedFiles:
     pristine_git_object: 284623c85bd0aa03079c3424ab7faf6b406f8276
   src/textql_sdk/models/textql_rpc_public_rbac_chatpermissionaction.py:
     id: 5c35b7c3fcc7
-    last_write_checksum: sha1:45627db61aaa081e1123cb9b2de28bac1887579a
-    pristine_git_object: 7ca4d38003ab9ef8165834f69f523262bc361f95
+    last_write_checksum: sha1:49b1e83899edb596a2266be797c6af254da89533
+    pristine_git_object: 41360bf94e09e06f0ffbdc0894bf334d58e1409f
   src/textql_sdk/models/textql_rpc_public_rbac_connectorpermissionaction.py:
     id: 2fc4c0d296f7
     last_write_checksum: sha1:3b2a1e15a0ba008222e95ca8dd76b5f4da9b9f49
@@ -16959,12 +16959,12 @@ trackedFiles:
     pristine_git_object: ab4c0d228ba1aaa5f581e4b730e177ec18b12d56
   src/textql_sdk/models/textql_rpc_public_rbac_dashboardpermissionaction.py:
     id: 4e09dad77a90
-    last_write_checksum: sha1:b745aff356f61f0f894743bcc389c877384a9f25
-    pristine_git_object: 909230f6df8975c097adef94218303c0764a7ede
+    last_write_checksum: sha1:ff35fccb2e94f9adc91040bcf8e4e700668165d7
+    pristine_git_object: 71d49a7a7daf273c31cca25b2bf79664a3b44f5d
   src/textql_sdk/models/textql_rpc_public_rbac_datasetpermissionaction.py:
     id: 17a6ef70e9d5
-    last_write_checksum: sha1:4f4eaf9b97c5b10ab13cf995779f6f180b48056d
-    pristine_git_object: 6770e27575dbb793262cfcb473c077d8d400318d
+    last_write_checksum: sha1:0c73fb5e7f5fb19aec4d2b7a5bcac721a34774fa
+    pristine_git_object: 2c1fb5f327f72ed261a36bd7c7f5a2f5ae0c4194
   src/textql_sdk/models/textql_rpc_public_rbac_deleterolerequest.py:
     id: 2ca0181885c3
     last_write_checksum: sha1:057f05289b002afb16588624565654a7dd1a8473
@@ -17171,8 +17171,8 @@ trackedFiles:
     pristine_git_object: 5644c9f4effb227e20b84ff86baa171a453d9293
   src/textql_sdk/models/textql_rpc_public_rbac_playbookpermissionaction.py:
     id: 807cd7749bf9
-    last_write_checksum: sha1:26b3f35542a351b50bd819d93170474515c1ef56
-    pristine_git_object: 69310c874d3447448d3cd2334038a082d16a1124
+    last_write_checksum: sha1:0fcc8803b193b19dba799ff898e69e37f710ac87
+    pristine_git_object: e5760e3634871011d50183c5ec772f4c332f084a
   src/textql_sdk/models/textql_rpc_public_rbac_rejectaccessrequestrequest.py:
     id: 2c26314d089f
     last_write_checksum: sha1:5c7bc5cd49175d138e194c202d7d9393ace4fad3
@@ -29595,27 +29595,4 @@ examples:
         default:
           application/json: {"code": "not_found"}
 examplesVersion: 1.0.2
-releaseNotes: |
-  ## Python SDK Changes:
-  * `textql.chats.attach_app()`:  `response.cell.union(patch_cell).patch_cell.diffs[]` **Changed** (Breaking ⚠️)
-  * `textql.chats.attach_dashboard()`:  `response.cell.union(patch_cell).patch_cell.diffs[]` **Changed** (Breaking ⚠️)
-  * `textql.chats.attach_dataset()`:  `response.cell.union(patch_cell).patch_cell.diffs[]` **Changed** (Breaking ⚠️)
-  * `textql.chats.check_streamlit_health()`:  `response.cell.union(patch_cell).patch_cell.diffs[]` **Changed** (Breaking ⚠️)
-  * `textql.chats.get_history()`:  `response.cells[].union(patch_cell).patch_cell.diffs[]` **Changed** (Breaking ⚠️)
-  * `textql.chats.poll_events()`:  `response.events[].union(cell).cell.union(patch_cell).patch_cell.diffs[]` **Changed** (Breaking ⚠️)
-  * `textql.chats.query_one_shot()`:  `response.cells[].union(patch_cell).patch_cell.diffs[]` **Changed** (Breaking ⚠️)
-  * `textql.chats.run()`:  `response.cells[].union(patch_cell).patch_cell.diffs[]` **Changed** (Breaking ⚠️)
-  * `textql.observability.get_check_record_fix()`:  `response.fix_patch_cell.union(patch_cell).patch_cell.diffs[]` **Changed** (Breaking ⚠️)
-  * `textql.observability.get_thread_warnings()`:  `response.warnings_by_chat.Map<textql.rpc.public.observe.ThreadWarningList>.warnings[].fix_patch_cell.union(patch_cell).patch_cell.diffs[]` **Changed** (Breaking ⚠️)
-  * `textql.ontology.create_context_patch_auto_approve_rule()`:  `response.rule` **Changed** (Breaking ⚠️)
-  * `textql.ontology.get_patch()`:  `response.diffs[]` **Changed** (Breaking ⚠️)
-  * `textql.ontology.get_patch_by_number()`:  `response.diffs[]` **Changed** (Breaking ⚠️)
-  * `textql.ontology.list_context_patch_auto_approve_rules()`:  `response.rules[]` **Changed** (Breaking ⚠️)
-  * `textql.ontology.list_patches()`:  `response.patches[].diffs[]` **Changed** (Breaking ⚠️)
-  * `textql.ontology.propose_change()`:  `response.patch.diffs[]` **Changed** (Breaking ⚠️)
-  * `textql.ontology.revert_patch()`:  `response.revert_patch.diffs[]` **Changed** (Breaking ⚠️)
-  * `textql.ontology.save_all_objects_as_config()`:  `response.patch.diffs[]` **Changed** (Breaking ⚠️)
-  * `textql.ontology.save_object_as_config()`:  `response.patch.diffs[]` **Changed** (Breaking ⚠️)
-  * `textql.ontology.update_context_patch_auto_approve_rule()`:  `response.rule` **Changed** (Breaking ⚠️)
-  * `textql.sandbox.diff_ontology_changes()`:  `response.diffs[]` **Changed** (Breaking ⚠️)
-  * `textql.sandbox.propose_ontology_changes()`:  `response.diffs[]` **Changed** (Breaking ⚠️)
+releaseNotes: "## Python SDK Changes:\n* `textql.agents.create()`: \n  *  `request.llm_model.enum(model_gpt_6_3_astra)` **Added**\n  *  `response.agent.llm_model.enum(model_gpt_6_3_astra)` **Added**\n* `textql.agents.duplicate()`:  `response.agent.llm_model.enum(model_gpt_6_3_astra)` **Added**\n* `textql.agents.get_agent()`:  `response.agent.llm_model.enum(model_gpt_6_3_astra)` **Added**\n* `textql.agents.list()`:  `response.agents[].llm_model.enum(model_gpt_6_3_astra)` **Added**\n* `textql.agents.update()`: \n  *  `request.llm_model.enum(model_gpt_6_3_astra)` **Added**\n  *  `response.agent.llm_model.enum(model_gpt_6_3_astra)` **Added**\n* `textql.chats.attach_agent()`:  `response.chat` **Changed**\n* `textql.chats.attach_app()`:  `response.cell` **Changed**\n* `textql.chats.attach_dashboard()`:  `response.cell` **Changed**\n* `textql.chats.attach_dataset()`:  `response.cell` **Changed**\n* `textql.chats.check_health()`: \n  *  `request.model.enum(model_gpt_6_3_astra)` **Added**\n* `textql.chats.check_streamlit_health()`:  `response.cell` **Changed**\n* `textql.chats.create_chat()`: \n  *  `request` **Changed**\n  *  `response.chat` **Changed**\n* `textql.chats.duplicate_chat()`: \n  *  `request.model.enum(model_gpt_6_3_astra)` **Added**\n  *  `response.chat` **Changed**\n* `textql.chats.get()`:  `response.chat` **Changed**\n* `textql.chats.get_artifacts_summary()`:  `response.artifacts[].file_key` **Added**\n* `textql.chats.get_history()`:  `response.cells[]` **Changed**\n* `textql.chats.get_all()`:  `response.chats[]` **Changed**\n* `textql.chats.get_playbook_chats()`:  `response.chats[]` **Changed**\n* `textql.chats.poll_events()`:  `response.events[].union(cell).cell` **Changed**\n* `textql.chats.query_one_shot()`: \n  *  `request.model.enum(model_gpt_6_3_astra)` **Added**\n  *  `response.cells[]` **Changed**\n* `textql.chats.run()`: \n  *  `request.model.enum(model_gpt_6_3_astra)` **Added**\n  *  `response.cells[]` **Changed**\n* `textql.chats.update()`:  `response.chat` **Changed**\n* `textql.harnesses.list()`:  `response.harnesses[].models[].enum(model_gpt_6_3_astra)` **Added**\n* `textql.observability.get_check_record_fix()`:  `response.fix_patch_cell` **Changed**\n* `textql.observability.get_thread_warnings()`:  `response.warnings_by_chat.Map<textql.rpc.public.observe.ThreadWarningList>.warnings[].fix_patch_cell` **Changed**\n* `textql.ontology.create_context_patch_auto_approve_rule()`:  `response.rule` **Changed**\n* `textql.ontology.get_patch()`:  `response.diffs[]` **Changed**\n* `textql.ontology.get_patch_by_number()`:  `response.diffs[]` **Changed**\n* `textql.ontology.list_context_patch_auto_approve_rules()`:  `response.rules[]` **Changed**\n* `textql.ontology.list_patches()`:  `response.patches[].diffs[]` **Changed**\n* `textql.ontology.propose_change()`:  `response.patch.diffs[]` **Changed**\n* `textql.ontology.revert_patch()`:  `response.revert_patch.diffs[]` **Changed**\n* `textql.ontology.save_all_objects_as_config()`:  `response.patch.diffs[]` **Changed**\n* `textql.ontology.save_object_as_config()`:  `response.patch.diffs[]` **Changed**\n* `textql.ontology.update_context_patch_auto_approve_rule()`:  `response.rule` **Changed**\n* `textql.playbooks.create_playbook()`:  `response.playbook.llm_model.enum(model_gpt_6_3_astra)` **Added**\n* `textql.playbooks.duplicate()`:  `response.playbook.llm_model.enum(model_gpt_6_3_astra)` **Added**\n* `textql.playbooks.fetch()`:  `response.playbook.llm_model.enum(model_gpt_6_3_astra)` **Added**\n* `textql.playbooks.get()`:  `response.playbooks[].llm_model.enum(model_gpt_6_3_astra)` **Added**\n* `textql.playbooks.update()`: \n  *  `request.llm_model.enum(model_gpt_6_3_astra)` **Added**\n  *  `response.playbook.llm_model.enum(model_gpt_6_3_astra)` **Added**\n* `textql.rbac.assign_permission_to_role()`:  `request.permission` **Changed**\n* `textql.rbac.create_role()`:  `response.role.allowed_models[].enum(model_gpt_6_3_astra)` **Added**\n* `textql.rbac.get_current_member_roles_and_permissions()`:  `response` **Changed**\n* `textql.rbac.get_member_roles()`:  `response.member_roles_by_email.Map<textql.rpc.public.rbac.MemberRoles>.roles[].allowed_models[].enum(model_gpt_6_3_astra)` **Added**\n* `textql.rbac.get_role()`:  `response.role.allowed_models[].enum(model_gpt_6_3_astra)` **Added**\n* `textql.rbac.get_role_permissions()`:  `response.permissions[].spec` **Changed**\n* `textql.rbac.import_roles()`:  `response.roles[].allowed_models[].enum(model_gpt_6_3_astra)` **Added**\n* `textql.rbac.list_permissions()`:  `response.permissions[].spec` **Changed**\n* `textql.rbac.list_roles()`:  `response.roles[].allowed_models[].enum(model_gpt_6_3_astra)` **Added**\n* `textql.rbac.remove_permission_from_role()`:  `request.permission` **Changed**\n* `textql.rbac.set_role_permissions()`: \n  *  `request.add_permissions[]` **Changed**\n* `textql.rbac.update_role()`: \n  *  `request.allowed_models[].enum(model_gpt_6_3_astra)` **Added**\n  *  `response.role.allowed_models[].enum(model_gpt_6_3_astra)` **Added**\n* `textql.rbac.who_am_i()`:  `response` **Changed**\n* `textql.sandbox.diff_ontology_changes()`:  `response.diffs[]` **Changed**\n* `textql.sandbox.propose_ontology_changes()`:  `response.diffs[]` **Changed**\n* `textql.settings.get()`:  `response.model_settings.default_model.enum(model_gpt_6_3_astra)` **Added**\n* `textql.settings.update_models()`: \n  *  `request.default_model.enum(model_gpt_6_3_astra)` **Added**\n  *  `response.model_settings.default_model.enum(model_gpt_6_3_astra)` **Added**\n* `textql.settings.update()`: \n  *  `request.enabled_models[].enum(model_gpt_6_3_astra)` **Added**\n  *  `response.model_settings.default_model.enum(model_gpt_6_3_astra)` **Added**\n"

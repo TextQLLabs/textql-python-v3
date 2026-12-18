@@ -35,6 +35,7 @@ TextqlRPCPublicChatLlmModel = Union[
         "MODEL_GPT_6_1_TERRA",
         "MODEL_GPT_6_2_ASTRA",
         "MODEL_GPT_6_2_SOL",
+        "MODEL_GPT_6_3_ASTRA",
         "MODEL_DEEPSEEK_3_2",
         "MODEL_GLM_5",
         "MODEL_VLLM",

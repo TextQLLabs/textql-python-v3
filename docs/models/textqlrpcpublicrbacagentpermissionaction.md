@@ -19,3 +19,4 @@ This is an open enum. Unrecognized values will not fail type checks.
 - `"AGENT_ACTION_READ_PRIVATE"`
 - `"AGENT_ACTION_WRITE"`
 - `"AGENT_ACTION_WRITE_PRIVATE"`
+- `"AGENT_ACTION_SHARE"`

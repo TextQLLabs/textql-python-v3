@@ -19,3 +19,4 @@ This is an open enum. Unrecognized values will not fail type checks.
 - `"DASHBOARD_ACTION_READ_PRIVATE"`
 - `"DASHBOARD_ACTION_WRITE"`
 - `"DASHBOARD_ACTION_WRITE_PRIVATE"`
+- `"DASHBOARD_ACTION_SHARE"`

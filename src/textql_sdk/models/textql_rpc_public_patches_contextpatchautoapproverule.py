@@ -6,6 +6,9 @@ import pydantic
 from pydantic import model_serializer
 from textql_sdk.types import (
     BaseModel,
+    Nullable,
+    OptionalNullable,
+    UNSET,
     UNSET_SENTINEL,
     current_exclude_none,
     serialize_with_info,
@@ -204,6 +207,9 @@ class TextqlRPCPublicPatchesContextPatchAutoApproveRuleTypedDict(TypedDict):
     http://joda-time.sourceforge.net/apidocs/org/joda/time/format/ISODateTimeFormat.html#dateTime()
     ) to obtain a formatter capable of generating timestamps in this format.
     """
+    kind: NotRequired[str]
+    state: NotRequired[str]
+    created_by: NotRequired[Nullable[str]]
 
 
 class TextqlRPCPublicPatchesContextPatchAutoApproveRule(BaseModel):
@@ -407,6 +413,14 @@ class TextqlRPCPublicPatchesContextPatchAutoApproveRule(BaseModel):
     ) to obtain a formatter capable of generating timestamps in this format.
     """
 
+    kind: Optional[str] = None
+
+    state: Optional[str] = None
+
+    created_by: Annotated[OptionalNullable[str], pydantic.Field(alias="createdBy")] = (
+        UNSET
+    )
+
     @model_serializer(mode="wrap")
     def _serialize_model_with_info(self, handler, info):
         return serialize_with_info(self.serialize_model, handler, info)
@@ -422,8 +436,12 @@ class TextqlRPCPublicPatchesContextPatchAutoApproveRule(BaseModel):
                 "enabled",
                 "createdAt",
                 "updatedAt",
+                "kind",
+                "state",
+                "createdBy",
             ]
         )
+        nullable_fields = set(["createdBy"])
         exclude_none = current_exclude_none()
         skip_filtered = exclude_none is False or current_filtered_dump()
         serialized = handler(self)
@@ -434,9 +452,17 @@ class TextqlRPCPublicPatchesContextPatchAutoApproveRule(BaseModel):
             if k not in serialized and n not in serialized and skip_filtered:
                 continue
             val = serialized.get(k, serialized.get(n))
+            is_nullable_and_explicitly_set = (
+                k in nullable_fields
+                and (self.__pydantic_fields_set__.intersection({n}))  # pylint: disable=no-member
+            )
 
             if val != UNSET_SENTINEL:
-                if val is not None or k not in optional_fields:
+                if (
+                    val is not None
+                    or k not in optional_fields
+                    or is_nullable_and_explicitly_set
+                ):
                     m[k] = val
 
         return m

@@ -23652,6 +23652,9 @@ components:
           title: thumbnail_url
           description: Small preview if available
           nullable: true
+        fileKey:
+          type: string
+          title: file_key
       title: ArtifactSummary
       additionalProperties: false
       description: Lightweight summary for drawer item list (minimal data transfer)
@@ -24475,6 +24478,10 @@ components:
           type: string
           title: harness_endpoint_id
           nullable: true
+        ontologyBranchId:
+          type: string
+          title: ontology_branch_id
+          nullable: true
       title: Chat
       additionalProperties: false
     textql.rpc.public.chat.ChatExecutionTiming:
@@ -24758,6 +24765,10 @@ components:
         harnessEndpointId:
           type: string
           title: harness_endpoint_id
+          nullable: true
+        ontologyBranchId:
+          type: string
+          title: ontology_branch_id
           nullable: true
       title: CreateRequest
       required:
@@ -25624,6 +25635,7 @@ components:
         - MODEL_GPT_6_1_TERRA
         - MODEL_GPT_6_2_ASTRA
         - MODEL_GPT_6_2_SOL
+        - MODEL_GPT_6_3_ASTRA
         - MODEL_DEEPSEEK_3_2
         - MODEL_GLM_5
         - MODEL_VLLM
@@ -34145,6 +34157,16 @@ components:
         updatedAt:
           title: updated_at
           $ref: '#/components/schemas/google.protobuf.Timestamp'
+        kind:
+          type: string
+          title: kind
+        state:
+          type: string
+          title: state
+        createdBy:
+          type: string
+          title: created_by
+          nullable: true
       title: ContextPatchAutoApproveRule
       additionalProperties: false
     textql.rpc.public.patches.ContextPatchAutoApproveRuleInput:
@@ -35877,11 +35899,6 @@ components:
           format: int32
         capabilities:
           title: capabilities
-          description: |-
-            capabilities is populated for open patches in ListPatches so the UI can
-             render only the action buttons the caller is permitted to use. Nil for
-             non-open patches (no actions are available) and for endpoints that don't
-             compute it.
           nullable: true
           $ref: '#/components/schemas/textql.rpc.public.patches.PatchCapabilities'
         codeOwnerStatus:
@@ -36004,6 +36021,12 @@ components:
           type: string
           title: new_content
           nullable: true
+        oldMode:
+          type: string
+          title: old_mode
+        newMode:
+          type: string
+          title: new_mode
       title: PatchDiff
       additionalProperties: false
     textql.rpc.public.patches.PatchHunk:
@@ -38762,6 +38785,7 @@ components:
         - AGENT_ACTION_READ_PRIVATE
         - AGENT_ACTION_WRITE
         - AGENT_ACTION_WRITE_PRIVATE
+        - AGENT_ACTION_SHARE
     textql.rpc.public.rbac.ApiAccessKeyPermissionAction:
       type: string
       title: ApiAccessKeyPermissionAction
@@ -39022,6 +39046,7 @@ components:
         - CHAT_ACTION_READ_PRIVATE
         - CHAT_ACTION_WRITE
         - CHAT_ACTION_WRITE_PRIVATE
+        - CHAT_ACTION_SHARE
     textql.rpc.public.rbac.ConnectorPermissionAction:
       type: string
       title: ConnectorPermissionAction
@@ -39373,6 +39398,7 @@ components:
         - DASHBOARD_ACTION_READ_PRIVATE
         - DASHBOARD_ACTION_WRITE
         - DASHBOARD_ACTION_WRITE_PRIVATE
+        - DASHBOARD_ACTION_SHARE
     textql.rpc.public.rbac.DatasetPermissionAction:
       type: string
       title: DatasetPermissionAction
@@ -39382,6 +39408,7 @@ components:
         - DATASET_ACTION_READ_PRIVATE
         - DATASET_ACTION_WRITE
         - DATASET_ACTION_WRITE_PRIVATE
+        - DATASET_ACTION_SHARE
     textql.rpc.public.rbac.DeleteRoleRequest:
       type: object
       properties:
@@ -40256,6 +40283,7 @@ components:
         - PLAYBOOK_ACTION_READ_PRIVATE
         - PLAYBOOK_ACTION_WRITE
         - PLAYBOOK_ACTION_WRITE_PRIVATE
+        - PLAYBOOK_ACTION_SHARE
     textql.rpc.public.rbac.RejectAccessRequestRequest:
       type: object
       properties:
@@ -44104,17 +44132,17 @@ components:
       in: header
       name: tql_api_key
 tags:
+  - name: ConnectorService
   - name: DashboardService
+  - name: PowerBIService
+  - name: TableauService
+  - name: DatasetService
+  - name: OntologyManagementService
   - name: AppService
     description: |-
       AppService manages data apps: the generative app execution primitive.
        An app is agent-authored single-file HTML/JS/CSS executing in a CSP sandbox,
        fed a snapshot of its declared data sources. First-class resource, not a dashboard.
-  - name: ConnectorService
-  - name: PowerBIService
-  - name: TableauService
-  - name: DatasetService
-  - name: OntologyManagementService
   - name: ChatService
   - name: AgentService
   - name: SecretService

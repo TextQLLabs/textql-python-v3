@@ -19,3 +19,4 @@ This is an open enum. Unrecognized values will not fail type checks.
 - `"DATASET_ACTION_READ_PRIVATE"`
 - `"DATASET_ACTION_WRITE"`
 - `"DATASET_ACTION_WRITE_PRIVATE"`
+- `"DATASET_ACTION_SHARE"`

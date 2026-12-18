@@ -257,6 +257,7 @@ class TextqlRPCPublicChatChatTypedDict(TypedDict):
     """
     harness: NotRequired[Nullable[str]]
     harness_endpoint_id: NotRequired[Nullable[str]]
+    ontology_branch_id: NotRequired[Nullable[str]]
 
 
 class TextqlRPCPublicChatChat(BaseModel):
@@ -557,6 +558,10 @@ class TextqlRPCPublicChatChat(BaseModel):
         OptionalNullable[str], pydantic.Field(alias="harnessEndpointId")
     ] = UNSET
 
+    ontology_branch_id: Annotated[
+        OptionalNullable[str], pydantic.Field(alias="ontologyBranchId")
+    ] = UNSET
+
     @model_serializer(mode="wrap")
     def _serialize_model_with_info(self, handler, info):
         return serialize_with_info(self._serialize_model, handler, info)
@@ -594,6 +599,7 @@ class TextqlRPCPublicChatChat(BaseModel):
                 "maxThinking",
                 "harness",
                 "harnessEndpointId",
+                "ontologyBranchId",
             ]
         )
         nullable_fields = set(
@@ -619,6 +625,7 @@ class TextqlRPCPublicChatChat(BaseModel):
                 "maxThinking",
                 "harness",
                 "harnessEndpointId",
+                "ontologyBranchId",
             ]
         )
         exclude_none = current_exclude_none()
